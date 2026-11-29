@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="560" viewBox="0 290 2600 560">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbf4e0"/><stop offset="1" stop-color="#f6f2ea"/></linearGradient>
+ <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#23364d" flood-opacity=".10"/></filter>
+</defs>
+<text x="88" y="112" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="54" font-weight="700" fill="#1c1610">音名数轴：半音与全音</text>
+<text x="92" y="168" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" fill="#4a4034">十二平均律的一组八度：相邻音名之间每前进一步，都是 1 个半音</text>
+<rect x="92" y="202" width="2420" height="76" rx="20" fill="#f3e6c8"/>
+<text x="126" y="251" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" fill="#4a4034">从 C 到高八度 C 共 12 个半音格；C♯ 与 D♭ 等音同位，其他升降音同理。</text>
+<rect x="245" y="385" width="170" height="112" fill="#edf4fb" stroke="#b8c8d9" stroke-width="2"/>
+    <text x="330" y="455" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="27" font-weight="700" fill="#6d8299">½</text>
+<rect x="415" y="385" width="170" height="112" fill="#f7f9fc" stroke="#b8c8d9" stroke-width="2"/>
+    <text x="500" y="455" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="27" font-weight="700" fill="#6d8299">½</text>
+<rect x="585" y="385" width="170" height="112" fill="#edf4fb" stroke="#b8c8d9" stroke-width="2"/>
+    <text x="670" y="455" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="27" font-weight="700" fill="#6d8299">½</text>
+<rect x="755" y="385" width="170" height="112" fill="#f7f9fc" stroke="#b8c8d9" stroke-width="2"/>
+    <text x="840" y="455" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="27" font-weight="700" fill="#6d8299">½</text>
+<rect x="925" y="385" width="170" height="112" fill="#edf4fb" stroke="#b8c8d9" stroke-width="2"/>
+    <text x="1010" y="455" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="27" font-weight="700" fill="#6d8299">½</text>
+<rect x="1095" y="385" width="170" height="112" fill="#f7f9fc" stroke="#b8c8d9" stroke-width="2"/>
+    <text x="1180" y="455" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="27" font-weight="700" fill="#6d8299">½</text>
+<rect x="1265" y="385" width="170" height="112" fill="#edf4fb" stroke="#b8c8d9" stroke-width="2"/>
+    <text x="1350" y="455" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="27" font-weight="700" fill="#6d8299">½</text>
+<rect x="1435" y="385" width="170" height="112" fill="#f7f9fc" stroke="#b8c8d9" stroke-width="2"/>
+    <text x="1520" y="455" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="27" font-weight="700" fill="#6d8299">½</text>
+<rect x="1605" y="385" width="170" height="112" fill="#edf4fb" stroke="#b8c8d9" stroke-width="2"/>
+    <text x="1690" y="455" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="27" font-weight="700" fill="#6d8299">½</text>
+<rect x="1775" y="385" width="170" height="112" fill="#f7f9fc" stroke="#b8c8d9" stroke-width="2"/>
+    <text x="1860" y="455" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="27" font-weight="700" fill="#6d8299">½</text>
+<rect x="1945" y="385" width="170" height="112" fill="#edf4fb" stroke="#b8c8d9" stroke-width="2"/>
+    <text x="2030" y="455" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="27" font-weight="700" fill="#6d8299">½</text>
+<rect x="2115" y="385" width="170" height="112" fill="#f7f9fc" stroke="#b8c8d9" stroke-width="2"/>
+    <text x="2200" y="455" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="27" font-weight="700" fill="#6d8299">½</text>
+<line x1="245" y1="383" x2="245" y2="497" stroke="#7793b3" stroke-width="3" opacity=".72"/>
+   <circle cx="245" cy="383" r="9" fill="#284d78" stroke="#fff" stroke-width="3"/>
+   <text x="245" y="311" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="31" font-weight="700" fill="#1b365d">C</text>
+   
+<line x1="415" y1="383" x2="415" y2="497" stroke="#c19068" stroke-width="2" opacity=".72"/>
+   <circle cx="415" cy="383" r="8" fill="#b86f35" stroke="#fff" stroke-width="3"/>
+   <text x="415" y="311" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="28" font-weight="700" fill="#a65d28">C♯</text>
+   <text x="415" y="349" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="22" fill="#a65d28">/ D♭</text>
+<line x1="585" y1="383" x2="585" y2="497" stroke="#7793b3" stroke-width="2" opacity=".72"/>
+   <circle cx="585" cy="383" r="9" fill="#284d78" stroke="#fff" stroke-width="3"/>
+   <text x="585" y="311" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="31" font-weight="700" fill="#1b365d">D</text>
+   
+<line x1="755" y1="383" x2="755" y2="497" stroke="#c19068" stroke-width="2" opacity=".72"/>
+   <circle cx="755" cy="383" r="8" fill="#b86f35" stroke="#fff" stroke-width="3"/>
+   <text x="755" y="311" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="28" font-weight="700" fill="#a65d28">D♯</text>
+   <text x="755" y="349" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="22" fill="#a65d28">/ E♭</text>
+<line x1="925" y1="383" x2="925" y2="497" stroke="#7793b3" stroke-width="2" opacity=".72"/>
+   <circle cx="925" cy="383" r="9" fill="#284d78" stroke="#fff" stroke-width="3"/>
+   <text x="925" y="311" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="31" font-weight="700" fill="#1b365d">E</text>
+   
+<line x1="1095" y1="383" x2="1095" y2="497" stroke="#7793b3" stroke-width="2" opacity=".72"/>
+   <circle cx="1095" cy="383" r="9" fill="#284d78" stroke="#fff" stroke-width="3"/>
+   <text x="1095" y="311" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="31" font-weight="700" fill="#1b365d">F</text>
+   
+<line x1="1265" y1="383" x2="1265" y2="497" stroke="#c19068" stroke-width="2" opacity=".72"/>
+   <circle cx="1265" cy="383" r="8" fill="#b86f35" stroke="#fff" stroke-width="3"/>
+   <text x="1265" y="311" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="28" font-weight="700" fill="#a65d28">F♯</text>
+   <text x="1265" y="349" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="22" fill="#a65d28">/ G♭</text>
+<line x1="1435" y1="383" x2="1435" y2="497" stroke="#7793b3" stroke-width="2" opacity=".72"/>
+   <circle cx="1435" cy="383" r="9" fill="#284d78" stroke="#fff" stroke-width="3"/>
+   <text x="1435" y="311" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="31" font-weight="700" fill="#1b365d">G</text>
+   
+<line x1="1605" y1="383" x2="1605" y2="497" stroke="#c19068" stroke-width="2" opacity=".72"/>
+   <circle cx="1605" cy="383" r="8" fill="#b86f35" stroke="#fff" stroke-width="3"/>
+   <text x="1605" y="311" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="28" font-weight="700" fill="#a65d28">G♯</text>
+   <text x="1605" y="349" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="22" fill="#a65d28">/ A♭</text>
+<line x1="1775" y1="383" x2="1775" y2="497" stroke="#7793b3" stroke-width="2" opacity=".72"/>
+   <circle cx="1775" cy="383" r="9" fill="#284d78" stroke="#fff" stroke-width="3"/>
+   <text x="1775" y="311" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="31" font-weight="700" fill="#1b365d">A</text>
+   
+<line x1="1945" y1="383" x2="1945" y2="497" stroke="#c19068" stroke-width="2" opacity=".72"/>
+   <circle cx="1945" cy="383" r="8" fill="#b86f35" stroke="#fff" stroke-width="3"/>
+   <text x="1945" y="311" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="28" font-weight="700" fill="#a65d28">A♯</text>
+   <text x="1945" y="349" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="22" fill="#a65d28">/ B♭</text>
+<line x1="2115" y1="383" x2="2115" y2="497" stroke="#7793b3" stroke-width="2" opacity=".72"/>
+   <circle cx="2115" cy="383" r="9" fill="#284d78" stroke="#fff" stroke-width="3"/>
+   <text x="2115" y="311" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="31" font-weight="700" fill="#1b365d">B</text>
+   
+<line x1="2285" y1="383" x2="2285" y2="497" stroke="#7793b3" stroke-width="3" opacity=".72"/>
+   <circle cx="2285" cy="383" r="9" fill="#284d78" stroke="#fff" stroke-width="3"/>
+   <text x="2285" y="311" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="31" font-weight="700" fill="#1b365d">C</text>
+   
+<path d="M 245 546 V 557 H 415 V 546" fill="none" stroke="#2d6f9f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="182" y="570" width="296" height="48" rx="16" fill="#fff" stroke="#2d6f9f" stroke-width="2"/>
+<text x="330" y="602" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#2d6f9f">1 格 = 半音</text>
+<path d="M 245 664 V 675 H 585 V 664" fill="none" stroke="#b16c30" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="267" y="688" width="296" height="48" rx="16" fill="#fff" stroke="#b16c30" stroke-width="2"/>
+<text x="415" y="720" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#b16c30">2 格 = 全音</text>
+<text x="92" y="818" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#4a4034">自然音之间的距离：</text>
+<text x="380" y="818" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" fill="#4a4034">C–D 2格　D–E 2格　E–F 1格　F–G 2格　G–A 2格　A–B 2格　B–C 1格</text>
+<text x="92" y="883" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" fill="#718096">记法：音名按半音依次排列；相邻两音相差 1 格（半音），隔一个半音再到下一音则相差 2 格（全音）。</text>
+</svg>

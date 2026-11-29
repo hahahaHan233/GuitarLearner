@@ -1,0 +1,273 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3040" height="1085" viewBox="0 305 3040 1085">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbf4e0"/><stop offset="1" stop-color="#f5f1ea"/></linearGradient>
+ <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eedcbd"/><stop offset="1" stop-color="#e5cfaa"/></linearGradient>
+ <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#23364d" flood-opacity=".10"/></filter>
+</defs>
+<text x="76" y="99" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="52" font-weight="700" fill="#1c1610">F 大调指板音阶顺序图</text>
+<text x="80" y="149" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" fill="#4a4034">标准调弦 · 0–12 品 · 每个亮色位置显示本调音阶中的音名与级数</text>
+<rect x="76" y="180" width="2888" height="116" rx="20" fill="#f3e6c8"/>
+<text x="112" y="224" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" fill="#4a4034">音名上行：F → G → A → B♭ → C → D → E → F</text>
+<text x="112" y="268" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" fill="#4a4034">级数顺序：1/do → 2/re → 3/mi → 4/fa → 5/sol → 6/la → 7/si → 1/do　｜　下行按相反顺序。相同数字表示同一级，可选相邻把位串联，不限定唯一指法。</text>
+<rect x="307" y="315" width="2730" height="63" rx="17" fill="#7a2e24"/>
+<text x="174" y="355" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#fff">弦</text>
+<text x="417.5" y="355" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#fff">0 · 空弦</text>
+<text x="622.5" y="355" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#fff">1 品</text>
+<text x="827.5" y="355" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#fff">2 品</text>
+<text x="1032.5" y="355" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#fff">3 品</text>
+<text x="1237.5" y="355" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#fff">4 品</text>
+<text x="1442.5" y="355" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#fff">5 品</text>
+<text x="1647.5" y="355" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#fff">6 品</text>
+<text x="1852.5" y="355" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#fff">7 品</text>
+<text x="2057.5" y="355" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#fff">8 品</text>
+<text x="2262.5" y="355" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#fff">9 品</text>
+<text x="2467.5" y="355" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#fff">10 品</text>
+<text x="2672.5" y="355" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#fff">11 品</text>
+<text x="2877.5" y="355" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#fff">12 品</text>
+<rect x="307" y="382" width="2681" height="942" rx="23" fill="url(#wood)" stroke="#cbb493" stroke-width="2" filter="url(#shadow)"/>
+<rect x="70" y="407" width="220" height="112" rx="18" fill="#f3e6c8"/>
+      <circle cx="102" cy="463" r="21" fill="#7a2e24"/>
+      <text x="102" y="470" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#fff">1</text>
+      <text x="137" y="451" font-family="Microsoft YaHei, Arial, sans-serif" font-size="24" font-weight="700" fill="#4a4034">1弦　e</text>
+      <text x="137" y="486" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#65758a">空弦：E</text>
+<line x1="321" y1="463" x2="2974" y2="463" stroke="#8d7659" stroke-width="2" opacity=".34"/>
+<rect x="322" y="398" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="417.5" y="452" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">E</text>
+        <rect x="366.5" y="468" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="417.5" y="494" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">7 · si</text>
+<rect x="527" y="398" width="191" height="130" rx="15" fill="#ead7b0" stroke="#c4a45a" stroke-width="2"/>
+        <text x="622.5" y="452" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">F</text>
+        <rect x="571.5" y="468" width="102" height="39" rx="13" fill="#c4a45a"/>
+        <text x="622.5" y="494" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">1 · do</text>
+<rect x="937" y="398" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="1032.5" y="452" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">G</text>
+        <rect x="981.5" y="468" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="1032.5" y="494" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">2 · re</text>
+<rect x="1347" y="398" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="1442.5" y="452" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">A</text>
+        <rect x="1391.5" y="468" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="1442.5" y="494" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">3 · mi</text>
+<rect x="1552" y="398" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="1647.5" y="452" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#1c1610">B♭</text>
+        <rect x="1596.5" y="468" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="1647.5" y="494" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">4 · fa</text>
+<rect x="1962" y="398" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="2057.5" y="452" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">C</text>
+        <rect x="2006.5" y="468" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="2057.5" y="494" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">5 · sol</text>
+<rect x="2372" y="398" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="2467.5" y="452" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">D</text>
+        <rect x="2416.5" y="468" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="2467.5" y="494" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">6 · la</text>
+<rect x="2782" y="398" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="2877.5" y="452" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">E</text>
+        <rect x="2826.5" y="468" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="2877.5" y="494" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">7 · si</text>
+<rect x="70" y="563" width="220" height="112" rx="18" fill="#f3e6c8"/>
+      <circle cx="102" cy="619" r="21" fill="#7a2e24"/>
+      <text x="102" y="626" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#fff">2</text>
+      <text x="137" y="607" font-family="Microsoft YaHei, Arial, sans-serif" font-size="24" font-weight="700" fill="#4a4034">2弦　B</text>
+      <text x="137" y="642" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#65758a">空弦：B</text>
+<line x1="321" y1="619" x2="2974" y2="619" stroke="#8d7659" stroke-width="2.3" opacity=".34"/>
+<rect x="527" y="554" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="622.5" y="608" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">C</text>
+        <rect x="571.5" y="624" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="622.5" y="650" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">5 · sol</text>
+<rect x="937" y="554" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="1032.5" y="608" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">D</text>
+        <rect x="981.5" y="624" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="1032.5" y="650" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">6 · la</text>
+<rect x="1347" y="554" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="1442.5" y="608" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">E</text>
+        <rect x="1391.5" y="624" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="1442.5" y="650" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">7 · si</text>
+<rect x="1552" y="554" width="191" height="130" rx="15" fill="#ead7b0" stroke="#c4a45a" stroke-width="2"/>
+        <text x="1647.5" y="608" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">F</text>
+        <rect x="1596.5" y="624" width="102" height="39" rx="13" fill="#c4a45a"/>
+        <text x="1647.5" y="650" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">1 · do</text>
+<rect x="1962" y="554" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="2057.5" y="608" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">G</text>
+        <rect x="2006.5" y="624" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="2057.5" y="650" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">2 · re</text>
+<rect x="2372" y="554" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="2467.5" y="608" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">A</text>
+        <rect x="2416.5" y="624" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="2467.5" y="650" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">3 · mi</text>
+<rect x="2577" y="554" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="2672.5" y="608" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#1c1610">B♭</text>
+        <rect x="2621.5" y="624" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="2672.5" y="650" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">4 · fa</text>
+<rect x="70" y="719" width="220" height="112" rx="18" fill="#f3e6c8"/>
+      <circle cx="102" cy="775" r="21" fill="#7a2e24"/>
+      <text x="102" y="782" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#fff">3</text>
+      <text x="137" y="763" font-family="Microsoft YaHei, Arial, sans-serif" font-size="24" font-weight="700" fill="#4a4034">3弦　G</text>
+      <text x="137" y="798" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#65758a">空弦：G</text>
+<line x1="321" y1="775" x2="2974" y2="775" stroke="#8d7659" stroke-width="2.7" opacity=".34"/>
+<rect x="322" y="710" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="417.5" y="764" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">G</text>
+        <rect x="366.5" y="780" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="417.5" y="806" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">2 · re</text>
+<rect x="732" y="710" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="827.5" y="764" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">A</text>
+        <rect x="776.5" y="780" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="827.5" y="806" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">3 · mi</text>
+<rect x="937" y="710" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="1032.5" y="764" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#1c1610">B♭</text>
+        <rect x="981.5" y="780" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="1032.5" y="806" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">4 · fa</text>
+<rect x="1347" y="710" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="1442.5" y="764" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">C</text>
+        <rect x="1391.5" y="780" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="1442.5" y="806" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">5 · sol</text>
+<rect x="1757" y="710" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="1852.5" y="764" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">D</text>
+        <rect x="1801.5" y="780" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="1852.5" y="806" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">6 · la</text>
+<rect x="2167" y="710" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="2262.5" y="764" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">E</text>
+        <rect x="2211.5" y="780" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="2262.5" y="806" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">7 · si</text>
+<rect x="2372" y="710" width="191" height="130" rx="15" fill="#ead7b0" stroke="#c4a45a" stroke-width="2"/>
+        <text x="2467.5" y="764" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">F</text>
+        <rect x="2416.5" y="780" width="102" height="39" rx="13" fill="#c4a45a"/>
+        <text x="2467.5" y="806" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">1 · do</text>
+<rect x="2782" y="710" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="2877.5" y="764" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">G</text>
+        <rect x="2826.5" y="780" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="2877.5" y="806" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">2 · re</text>
+<rect x="70" y="875" width="220" height="112" rx="18" fill="#f3e6c8"/>
+      <circle cx="102" cy="931" r="21" fill="#7a2e24"/>
+      <text x="102" y="938" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#fff">4</text>
+      <text x="137" y="919" font-family="Microsoft YaHei, Arial, sans-serif" font-size="24" font-weight="700" fill="#4a4034">4弦　D</text>
+      <text x="137" y="954" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#65758a">空弦：D</text>
+<line x1="321" y1="931" x2="2974" y2="931" stroke="#8d7659" stroke-width="3.1" opacity=".34"/>
+<rect x="322" y="866" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="417.5" y="920" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">D</text>
+        <rect x="366.5" y="936" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="417.5" y="962" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">6 · la</text>
+<rect x="732" y="866" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="827.5" y="920" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">E</text>
+        <rect x="776.5" y="936" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="827.5" y="962" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">7 · si</text>
+<rect x="937" y="866" width="191" height="130" rx="15" fill="#ead7b0" stroke="#c4a45a" stroke-width="2"/>
+        <text x="1032.5" y="920" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">F</text>
+        <rect x="981.5" y="936" width="102" height="39" rx="13" fill="#c4a45a"/>
+        <text x="1032.5" y="962" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">1 · do</text>
+<rect x="1347" y="866" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="1442.5" y="920" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">G</text>
+        <rect x="1391.5" y="936" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="1442.5" y="962" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">2 · re</text>
+<rect x="1757" y="866" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="1852.5" y="920" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">A</text>
+        <rect x="1801.5" y="936" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="1852.5" y="962" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">3 · mi</text>
+<rect x="1962" y="866" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="2057.5" y="920" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#1c1610">B♭</text>
+        <rect x="2006.5" y="936" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="2057.5" y="962" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">4 · fa</text>
+<rect x="2372" y="866" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="2467.5" y="920" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">C</text>
+        <rect x="2416.5" y="936" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="2467.5" y="962" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">5 · sol</text>
+<rect x="2782" y="866" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="2877.5" y="920" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">D</text>
+        <rect x="2826.5" y="936" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="2877.5" y="962" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">6 · la</text>
+<rect x="70" y="1031" width="220" height="112" rx="18" fill="#f3e6c8"/>
+      <circle cx="102" cy="1087" r="21" fill="#7a2e24"/>
+      <text x="102" y="1094" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#fff">5</text>
+      <text x="137" y="1075" font-family="Microsoft YaHei, Arial, sans-serif" font-size="24" font-weight="700" fill="#4a4034">5弦　A</text>
+      <text x="137" y="1110" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#65758a">空弦：A</text>
+<line x1="321" y1="1087" x2="2974" y2="1087" stroke="#8d7659" stroke-width="3.5" opacity=".34"/>
+<rect x="322" y="1022" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="417.5" y="1076" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">A</text>
+        <rect x="366.5" y="1092" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="417.5" y="1118" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">3 · mi</text>
+<rect x="527" y="1022" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="622.5" y="1076" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#1c1610">B♭</text>
+        <rect x="571.5" y="1092" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="622.5" y="1118" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">4 · fa</text>
+<rect x="937" y="1022" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="1032.5" y="1076" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">C</text>
+        <rect x="981.5" y="1092" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="1032.5" y="1118" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">5 · sol</text>
+<rect x="1347" y="1022" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="1442.5" y="1076" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">D</text>
+        <rect x="1391.5" y="1092" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="1442.5" y="1118" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">6 · la</text>
+<rect x="1757" y="1022" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="1852.5" y="1076" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">E</text>
+        <rect x="1801.5" y="1092" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="1852.5" y="1118" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">7 · si</text>
+<rect x="1962" y="1022" width="191" height="130" rx="15" fill="#ead7b0" stroke="#c4a45a" stroke-width="2"/>
+        <text x="2057.5" y="1076" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">F</text>
+        <rect x="2006.5" y="1092" width="102" height="39" rx="13" fill="#c4a45a"/>
+        <text x="2057.5" y="1118" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">1 · do</text>
+<rect x="2372" y="1022" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="2467.5" y="1076" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">G</text>
+        <rect x="2416.5" y="1092" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="2467.5" y="1118" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">2 · re</text>
+<rect x="2782" y="1022" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="2877.5" y="1076" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">A</text>
+        <rect x="2826.5" y="1092" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="2877.5" y="1118" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">3 · mi</text>
+<rect x="70" y="1187" width="220" height="112" rx="18" fill="#f3e6c8"/>
+      <circle cx="102" cy="1243" r="21" fill="#7a2e24"/>
+      <text x="102" y="1250" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#fff">6</text>
+      <text x="137" y="1231" font-family="Microsoft YaHei, Arial, sans-serif" font-size="24" font-weight="700" fill="#4a4034">6弦　E</text>
+      <text x="137" y="1266" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#65758a">空弦：E</text>
+<line x1="321" y1="1243" x2="2974" y2="1243" stroke="#8d7659" stroke-width="4" opacity=".34"/>
+<rect x="322" y="1178" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="417.5" y="1232" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">E</text>
+        <rect x="366.5" y="1248" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="417.5" y="1274" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">7 · si</text>
+<rect x="527" y="1178" width="191" height="130" rx="15" fill="#ead7b0" stroke="#c4a45a" stroke-width="2"/>
+        <text x="622.5" y="1232" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">F</text>
+        <rect x="571.5" y="1248" width="102" height="39" rx="13" fill="#c4a45a"/>
+        <text x="622.5" y="1274" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">1 · do</text>
+<rect x="937" y="1178" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="1032.5" y="1232" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">G</text>
+        <rect x="981.5" y="1248" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="1032.5" y="1274" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">2 · re</text>
+<rect x="1347" y="1178" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="1442.5" y="1232" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">A</text>
+        <rect x="1391.5" y="1248" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="1442.5" y="1274" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">3 · mi</text>
+<rect x="1552" y="1178" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="1647.5" y="1232" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#1c1610">B♭</text>
+        <rect x="1596.5" y="1248" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="1647.5" y="1274" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">4 · fa</text>
+<rect x="1962" y="1178" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="2057.5" y="1232" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">C</text>
+        <rect x="2006.5" y="1248" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="2057.5" y="1274" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">5 · sol</text>
+<rect x="2372" y="1178" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="2467.5" y="1232" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">D</text>
+        <rect x="2416.5" y="1248" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="2467.5" y="1274" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">6 · la</text>
+<rect x="2782" y="1178" width="191" height="130" rx="15" fill="#fbf4e0" stroke="#d7c297" stroke-width="2"/>
+        <text x="2877.5" y="1232" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#1c1610">E</text>
+        <rect x="2826.5" y="1248" width="102" height="39" rx="13" fill="#e4d2a6"/>
+        <text x="2877.5" y="1274" text-anchor="middle" font-family="Arial, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#4a4034">7 · si</text>
+<line x1="315" y1="390" x2="315" y2="1316" stroke="#bba78c" stroke-width="2" opacity=".65"/>
+<line x1="520" y1="390" x2="520" y2="1316" stroke="#566d85" stroke-width="7" opacity=".65"/>
+<line x1="725" y1="390" x2="725" y2="1316" stroke="#bba78c" stroke-width="2" opacity=".65"/>
+<line x1="930" y1="390" x2="930" y2="1316" stroke="#bba78c" stroke-width="2" opacity=".65"/>
+<line x1="1135" y1="390" x2="1135" y2="1316" stroke="#bba78c" stroke-width="2" opacity=".65"/>
+<line x1="1340" y1="390" x2="1340" y2="1316" stroke="#bba78c" stroke-width="2" opacity=".65"/>
+<line x1="1545" y1="390" x2="1545" y2="1316" stroke="#bba78c" stroke-width="2" opacity=".65"/>
+<line x1="1750" y1="390" x2="1750" y2="1316" stroke="#bba78c" stroke-width="2" opacity=".65"/>
+<line x1="1955" y1="390" x2="1955" y2="1316" stroke="#bba78c" stroke-width="2" opacity=".65"/>
+<line x1="2160" y1="390" x2="2160" y2="1316" stroke="#bba78c" stroke-width="2" opacity=".65"/>
+<line x1="2365" y1="390" x2="2365" y2="1316" stroke="#bba78c" stroke-width="2" opacity=".65"/>
+<line x1="2570" y1="390" x2="2570" y2="1316" stroke="#bba78c" stroke-width="2" opacity=".65"/>
+<line x1="2775" y1="390" x2="2775" y2="1316" stroke="#bba78c" stroke-width="2" opacity=".65"/>
+<line x1="2980" y1="390" x2="2980" y2="1316" stroke="#bba78c" stroke-width="2" opacity=".65"/>
+<text x="180" y="1360" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#4a4034">品位标记</text>
+<circle cx="1032.5" cy="1352" r="7" fill="#d59b36"/>
+<circle cx="1442.5" cy="1352" r="7" fill="#d59b36"/>
+<circle cx="1852.5" cy="1352" r="7" fill="#d59b36"/>
+<circle cx="2262.5" cy="1352" r="7" fill="#d59b36"/>
+<circle cx="2862.5" cy="1352" r="7" fill="#d59b36"/><circle cx="2892.5" cy="1352" r="7" fill="#d59b36"/>
+<text x="76" y="1484" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#718096">读法：亮色音格依次按级数 1→2→3→4→5→6→7→1 连接；可在相邻弦与把位间选择顺手路线。灰色音格不属于本调的大调音阶。12 品与空弦为同一音级，高一个八度。</text>
+</svg>

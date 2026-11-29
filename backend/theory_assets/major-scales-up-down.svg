@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3400" height="1235" viewBox="0 345 3400 1235">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbf4e0"/><stop offset="1" stop-color="#f6f2ea"/></linearGradient>
+ <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#23364d" flood-opacity=".10"/></filter>
+</defs>
+<text x="88" y="100" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="55" font-weight="700" fill="#1c1610">大调音阶走向：12 个调的上行与下行</text>
+<text x="92" y="151" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" fill="#4a4034">每一行是一种大调；上行从主音唱到高八度主音，下行再按相反次序返回。</text>
+<rect x="88" y="180" width="3224" height="70" rx="19" fill="#f3e6c8"/>
+<text x="124" y="226" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" fill="#4a4034">大调音阶半音数：全音 · 全音 · 半音 · 全音 · 全音 · 全音 · 半音　　（全全半全全全半）</text>
+<rect x="88" y="266" width="3224" height="72" rx="19" fill="#f2f5f8"/>
+<text x="124" y="312" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" fill="#4a4034">移动唱名：上行　do re mi fa sol la si do　　下行　do si la sol fa mi re do</text>
+<rect x="88" y="354" width="3224" height="156" rx="24" fill="#fff8e9" stroke="#efddbb" stroke-width="2" filter="url(#shadow)"/>
+<rect x="112" y="374" width="208" height="52" rx="16" fill="#d59b36"/>
+<text x="216" y="409" text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#fff">F 大调示范</text>
+<text x="356" y="409" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#8a5e19">F 作 do（移动唱名）</text>
+<text x="356" y="454" font-family="Arial, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" fill="#1c1610">↑ 上行　F　G　A　B♭　C　D　E　F</text>
+<text x="356" y="490" font-family="Arial, Microsoft YaHei, sans-serif" font-size="23" fill="#4a4034">do　re　mi　fa　sol　la　si　do</text>
+<line x1="1740" y1="377" x2="1740" y2="488" stroke="#e1d2b6" stroke-width="2"/>
+<text x="1800" y="409" font-family="Arial, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" fill="#1c1610">↓ 下行　F　E　D　C　B♭　A　G　F</text>
+<text x="1800" y="454" font-family="Arial, Microsoft YaHei, sans-serif" font-size="23" fill="#4a4034">do　si　la　sol　fa　mi　re　do</text>
+<text x="1800" y="490" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" fill="#718096">B♭ 是 F 大调中的第 4 级音（fa）。</text>
+<rect x="88" y="542" width="3224" height="70" rx="18" fill="#7a2e24"/>
+<text x="126" y="587" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#fff">调性</text>
+<text x="490" y="587" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#fff">↑ 上行音名（主音 → 高八度主音）</text>
+<text x="1980" y="587" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#fff">↓ 下行音名（主音 → 低八度主音）</text>
+<rect x="88" y="635" width="3224" height="75" rx="13" fill="#f4f7fa"/>
+    <rect x="104" y="643" width="352" height="59" rx="12" fill="#e4edf6"/>
+    <text x="126" y="682" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#243d5d">C 大调</text>
+    <text x="490" y="684" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="500" fill="#7a2e24">C　D　E　F　G　A　B　C</text>
+    <text x="1980" y="684" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="500" fill="#7a2e24">C　B　A　G　F　E　D　C</text>
+<rect x="88" y="713" width="3224" height="75" rx="13" fill="#ffffff"/>
+    <rect x="104" y="721" width="352" height="59" rx="12" fill="#e4edf6"/>
+    <text x="126" y="760" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#243d5d">D♭ 大调（C♯）</text>
+    <text x="490" y="762" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="500" fill="#7a2e24">D♭　E♭　F　G♭　A♭　B♭　C　D♭</text>
+    <text x="1980" y="762" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="500" fill="#7a2e24">D♭　C　B♭　A♭　G♭　F　E♭　D♭</text>
+<rect x="88" y="791" width="3224" height="75" rx="13" fill="#f4f7fa"/>
+    <rect x="104" y="799" width="352" height="59" rx="12" fill="#e4edf6"/>
+    <text x="126" y="838" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#243d5d">D 大调</text>
+    <text x="490" y="840" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="500" fill="#7a2e24">D　E　F♯　G　A　B　C♯　D</text>
+    <text x="1980" y="840" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="500" fill="#7a2e24">D　C♯　B　A　G　F♯　E　D</text>
+<rect x="88" y="869" width="3224" height="75" rx="13" fill="#ffffff"/>
+    <rect x="104" y="877" width="352" height="59" rx="12" fill="#e4edf6"/>
+    <text x="126" y="916" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#243d5d">E♭ 大调（D♯）</text>
+    <text x="490" y="918" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="500" fill="#7a2e24">E♭　F　G　A♭　B♭　C　D　E♭</text>
+    <text x="1980" y="918" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="500" fill="#7a2e24">E♭　D　C　B♭　A♭　G　F　E♭</text>
+<rect x="88" y="947" width="3224" height="75" rx="13" fill="#f4f7fa"/>
+    <rect x="104" y="955" width="352" height="59" rx="12" fill="#e4edf6"/>
+    <text x="126" y="994" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#243d5d">E 大调</text>
+    <text x="490" y="996" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="500" fill="#7a2e24">E　F♯　G♯　A　B　C♯　D♯　E</text>
+    <text x="1980" y="996" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="500" fill="#7a2e24">E　D♯　C♯　B　A　G♯　F♯　E</text>
+<rect x="88" y="1025" width="3224" height="75" rx="13" fill="#fff1d1"/>
+    <rect x="104" y="1033" width="352" height="59" rx="12" fill="#f3d690"/>
+    <text x="126" y="1072" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#243d5d">F 大调</text>
+    <text x="490" y="1074" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#7a2e24">F　G　A　B♭　C　D　E　F</text>
+    <text x="1980" y="1074" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#7a2e24">F　E　D　C　B♭　A　G　F</text>
+<rect x="88" y="1103" width="3224" height="75" rx="13" fill="#f4f7fa"/>
+    <rect x="104" y="1111" width="352" height="59" rx="12" fill="#e4edf6"/>
+    <text x="126" y="1150" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#243d5d">F♯ 大调（G♭）</text>
+    <text x="490" y="1152" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="500" fill="#7a2e24">F♯　G♯　A♯　B　C♯　D♯　E♯　F♯</text>
+    <text x="1980" y="1152" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="500" fill="#7a2e24">F♯　E♯　D♯　C♯　B　A♯　G♯　F♯</text>
+<rect x="88" y="1181" width="3224" height="75" rx="13" fill="#ffffff"/>
+    <rect x="104" y="1189" width="352" height="59" rx="12" fill="#e4edf6"/>
+    <text x="126" y="1228" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#243d5d">G 大调</text>
+    <text x="490" y="1230" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="500" fill="#7a2e24">G　A　B　C　D　E　F♯　G</text>
+    <text x="1980" y="1230" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="500" fill="#7a2e24">G　F♯　E　D　C　B　A　G</text>
+<rect x="88" y="1259" width="3224" height="75" rx="13" fill="#f4f7fa"/>
+    <rect x="104" y="1267" width="352" height="59" rx="12" fill="#e4edf6"/>
+    <text x="126" y="1306" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#243d5d">A♭ 大调（G♯）</text>
+    <text x="490" y="1308" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="500" fill="#7a2e24">A♭　B♭　C　D♭　E♭　F　G　A♭</text>
+    <text x="1980" y="1308" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="500" fill="#7a2e24">A♭　G　F　E♭　D♭　C　B♭　A♭</text>
+<rect x="88" y="1337" width="3224" height="75" rx="13" fill="#ffffff"/>
+    <rect x="104" y="1345" width="352" height="59" rx="12" fill="#e4edf6"/>
+    <text x="126" y="1384" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#243d5d">A 大调</text>
+    <text x="490" y="1386" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="500" fill="#7a2e24">A　B　C♯　D　E　F♯　G♯　A</text>
+    <text x="1980" y="1386" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="500" fill="#7a2e24">A　G♯　F♯　E　D　C♯　B　A</text>
+<rect x="88" y="1415" width="3224" height="75" rx="13" fill="#f4f7fa"/>
+    <rect x="104" y="1423" width="352" height="59" rx="12" fill="#e4edf6"/>
+    <text x="126" y="1462" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#243d5d">B♭ 大调（A♯）</text>
+    <text x="490" y="1464" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="500" fill="#7a2e24">B♭　C　D　E♭　F　G　A　B♭</text>
+    <text x="1980" y="1464" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="500" fill="#7a2e24">B♭　A　G　F　E♭　D　C　B♭</text>
+<rect x="88" y="1493" width="3224" height="75" rx="13" fill="#ffffff"/>
+    <rect x="104" y="1501" width="352" height="59" rx="12" fill="#e4edf6"/>
+    <text x="126" y="1540" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#243d5d">B 大调</text>
+    <text x="490" y="1542" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="500" fill="#7a2e24">B　C♯　D♯　E　F♯　G♯　A♯　B</text>
+    <text x="1980" y="1542" font-family="Arial, Microsoft YaHei, sans-serif" font-size="29" font-weight="500" fill="#7a2e24">B　A♯　G♯　F♯　E　D♯　C♯　B</text>
+<text x="92" y="1602" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" fill="#4a4034">读法：在每个大调中，主音唱作 do；同一条大调音阶的音名会变化，移动唱名和级数规律不变。</text>
+<text x="92" y="1650" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" fill="#718096">等音调名括号提示：D♭ = C♯、E♭ = D♯、F♯ = G♭、A♭ = G♯、B♭ = A♯。各调采用常见的升降号拼写。</text>
+<text x="92" y="1695" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" fill="#718096">提示：此图整理的是大调音阶；自然小调的全半音走向不同，可另按小调体系整理。</text>
+</svg>

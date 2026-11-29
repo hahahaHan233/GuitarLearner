@@ -1,0 +1,11 @@
+backend/.venv/
+backend/data/*.db
+backend/data/*.db-journal
+backend/__pycache__/
+backend/**/__pycache__/
+backend/.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+.api.pid
+.ui.pid
+.DS_Store
